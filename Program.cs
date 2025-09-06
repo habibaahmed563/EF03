@@ -1,10 +1,15 @@
-﻿namespace EF03
+﻿using EF03.Context;
+
+namespace EF03
 {
     internal class Program
     {
-        static void Main(string[] args)
+        static void Main()
         {
-            Console.WriteLine("Hello, World!");
+            using AppdbContext context = new AppdbContext();
+
+            // CRUD
+
         }
     }
 }
