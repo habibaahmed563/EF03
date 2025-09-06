@@ -9,7 +9,7 @@ using System.Threading.Tasks;
 
 namespace EF03.Context
 {
-    internal class AppdbContext : DbContext
+    internal class AppHpContext : DbContext
     {
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {

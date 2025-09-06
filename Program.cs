@@ -6,7 +6,7 @@ namespace EF03
     {
         static void Main()
         {
-            using AppdbContext context = new AppdbContext();
+            //using AppdbContext context = new AppdbContext();
 
             // CRUD
 
